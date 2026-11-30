@@ -1,5 +1,3 @@
-# afafa.mbnpwrules
-<div align="center">
 
 # ⚠️ ПРАВИЛА СООБЩЕСТВА — ЧИТАТЬ ВСЕМ ⚠️
 
