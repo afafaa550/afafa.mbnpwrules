@@ -1,0 +1,1 @@
+# afafa.mbnpwrules
