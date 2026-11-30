@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Правила Сообщества</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    background: #0a0a0a;
+    background-image: 
+      radial-gradient(circle at 20% 50%, rgba(139, 0, 0, 0.15) 0%, transparent 50%),
+      radial-gradient(circle at 80% 80%, rgba(139, 0, 0, 0.1) 0%, transparent 50%);
+    color: #e0e0e0;
+    font-family: 'Segoe UI', 'Roboto', sans-serif;
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+  }
+
+  .container {
+    max-width: 850px;
+    width: 100%;
+    background: linear-gradient(145deg, #0f0f0f 0%, #1a0505 100%);
+    border: 2px solid #8B0000;
+    border-radius: 16px;
+    padding: 50px 45px;
+    box-shadow: 
+      0 0 40px rgba(139, 0, 0, 0.4),
+      inset 0 0 60px rgba(0, 0, 0, 0.8);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #DC143C, #8B0000, #DC143C, transparent);
+    box-shadow: 0 0 15px #DC143C;
+  }
+
+  .header {
+    text-align: center;
+    margin-bottom: 35px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid rgba(139, 0, 0, 0.4);
+  }
+
+  .header h1 {
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    background: linear-gradient(180deg, #FF4444 0%, #8B0000 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 0 30px rgba(220, 20, 60, 0.5);
+    margin-bottom: 18px;
+  }
+
+  .header p {
+    color: #b0b0b0;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .header p strong {
+    color: #DC143C;
+  }
+
+  .rule {
+    margin-bottom: 22px;
+    padding: 18px 22px;
+    background: rgba(0, 0, 0, 0.5);
+    border-left: 3px solid #8B0000;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+  }
+
+  .rule:hover {
+    border-left-color: #DC143C;
+    background: rgba(139, 0, 0, 0.08);
+    transform: translateX(5px);
+    box-shadow: -5px 0 20px rgba(220, 20, 60, 0.2);
+  }
+
+  .rule-title {
+    color: #DC143C;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+  }
+
+  .rule-number {
+    display: inline-block;
+    color: #8B0000;
+    font-weight: 900;
+    margin-right: 8px;
+    text-shadow: 0 0 10px rgba(139, 0, 0, 0.6);
+  }
+
+  .rule-text {
+    color: #c8c8c8;
+    font-size: 14.5px;
+    line-height: 1.7;
+  }
+
+  .footer {
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(139, 0, 0, 0.4);
+    text-align: center;
+    color: #b0b0b0;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .footer strong {
+    color: #DC143C;
+    text-shadow: 0 0 10px rgba(220, 20, 60, 0.4);
+  }
+
+  .link {
+    color: #DC143C;
+    text-decoration: none;
+    border-bottom: 1px dashed #8B0000;
+    transition: all 0.2s;
+  }
+
+  .link:hover {
+    color: #FF4444;
+    text-shadow: 0 0 8px rgba(220, 20, 60, 0.6);
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  
+  <div class="header">
+    <h1>⚠️ ПРАВИЛА СООБЩЕСТВА — ЧИТАТЬ ВСЕМ ⚠️</h1>
+    <p>Ребята, мы здесь собираемся, чтобы кайфово провести время. Модераторы — не злые роботы, но они следят за порядком, чтобы всем было комфортно. Помните: <strong>стример всегда оставляет за собой последнее слово</strong>.</p>
+  </div>
+
+  <div class="rule">
+    <div class="rule-title"><span class="rule-number">1.</span> БАЗА И ЗАПРЕТКИ</div>
+    <div class="rule-text">Твич — площадка строгая. Перед тем как что-то написать, дважды подумай, не улетит ли канал в бан. Весь список слов-табу лежит здесь: <a href="#" class="link">СПИСОК ЗАПРЕТОК</a>.</div>
+  </div>
+
+  <div class="rule">
+    <div class="rule-title"><span class="rule-number">2.</span> УВАЖЕНИЕ</div>
+    <div class="rule-text">Мы не приветствуем жесткий хейт, агрессивную политику и разжигание конфликтов. Будьте проще, и люди к вам потянутся.</div>
+  </div>
+
+  <div class="rule">
+    <div class="rule-title"><span class="rule-number">3.</span> МОДЕРКИ И VIP</div>
+    <div class="rule-text">Не нужно клянчить статус или роль в чате — это верный способ их никогда не получить. Хочешь поддержать и выделиться? VIP — 5000р.</div>
+  </div>
+
+  <div class="rule">
+    <div class="rule-title"><span class="rule-number">4.</span> БЕЗОПАСНОСТЬ</div>
+    <div class="rule-text">Не кидайте в чат свои (или чужие) номера телефонов, адреса или данные карт. Мы за приватность.</div>
+  </div>
+
+  <div class="rule">
+    <div class="rule-title"><span class="rule-number">5.</span> СПОЙЛЕРЫ</div>
+    <div class="rule-text">Не убивайте интерес к игре или фильму. Если стример не просил совета (бэкситинг) или подсказки — лучше промолчать.</div>
+  </div>
+
+  <div class="rule">
+    <div class="rule-title"><span class="rule-number">6.</span> РЕКЛАМА</div>
+    <div class="rule-text">Пиар своих каналов, соцсетей или сторонних ресурсов без согласования запрещен. Уважайте чужой труд.</div>
+  </div>
+
+  <div class="rule">
+    <div class="rule-title"><span class="rule-number">7.</span> ЯЗЫК ЧАТА</div>
+    <div class="rule-text">Общаемся на русском. Мы не против других языков, но модераторы должны понимать, о чем идет речь.</div>
+  </div>
+
+  <div class="rule">
+    <div class="rule-title"><span class="rule-number">8.</span> УПОМИНАНИЯ (PING)</div>
+    <div class="rule-text">Не стоит без повода тегать стримера или модераторов по 10 раз подряд. Если вопрос важный — его заметят.</div>
+  </div>
+
+  <div class="rule">
+    <div class="rule-title"><span class="rule-number">9.</span> СМАЙЛИКИ</div>
+    <div class="rule-text">Чтобы видеть всю красоту и локальные мемы, поставьте расширение 7tv. Без него чат наполовину пуст.</div>
+  </div>
+
+  <div class="rule">
+    <div class="rule-title"><span class="rule-number">10.</span> ТЕЛЕГРАМ</div>
+    <div class="rule-text">Все анонсы, лайф-контент и важные новости — только в Telegram. Там уютно.</div>
+  </div>
+
+  <div class="rule">
+    <div class="rule-title"><span class="rule-number">11.</span> СПАМ И ФЛУД</div>
+    <div class="rule-text">Огромные полотна текста, одинаковые сообщения и капс — мимо. Не мешайте другим читать чат.</div>
+  </div>
+
+  <div class="footer">
+    Давайте создавать <strong>крутую атмосферу</strong> вместе. Приятного отдыха на стриме!
+  </div>
+
+</div>
+
+</body>
+</html>
